@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="API-Proauto/API-Proauto.csproj" />
+  <Project Path="Test-API-Proauto/Test-API-Proauto.csproj" Id="72a6f0b2-9c79-48f8-b1a3-f54601a07b58" />
+</Solution>
